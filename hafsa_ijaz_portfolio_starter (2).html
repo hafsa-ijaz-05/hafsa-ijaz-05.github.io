@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hafsa Ijaz — MSc Software Engineering student at The Islamia University of Bahawalpur.">
+  <title>Hafsa Ijaz | Software Engineering Student</title>
+  <style>
+    :root {
+      --bg: #080d1b;
+      --panel: #111a2e;
+      --panel2: #0d1527;
+      --text: #f4f7ff;
+      --muted: #aab6cc;
+      --blue: #70a7ff;
+      --purple: #a78bfa;
+      --line: rgba(255,255,255,.10);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 80% 8%, rgba(112,167,255,.16), transparent 28rem),
+        radial-gradient(circle at 5% 40%, rgba(167,139,250,.10), transparent 24rem),
+        var(--bg);
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1100px, 90%); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(8,13,27,.88); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-size: 1.15rem; font-weight: 800; letter-spacing: .3px; }
+    .brand span { color: var(--blue); }
+    .navlinks { display: flex; gap: 22px; flex-wrap: wrap; }
+    .navlinks a { color: var(--muted); font-size: .9rem; }
+    .navlinks a:hover { color: var(--blue); }
+    .hero { min-height: 77vh; display: grid; align-items: center; padding: 90px 0 75px; }
+    .eyebrow { color: var(--blue); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: .78rem; }
+    h1 { font-size: clamp(2.8rem, 7vw, 5.3rem); line-height: 1.08; margin: 16px 0; letter-spacing: -2px; }
+    h1 span, .gradient { background: linear-gradient(90deg, var(--blue), var(--purple)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero h2 { color: #dce7ff; font-size: clamp(1.15rem, 3vw, 1.65rem); font-weight: 600; }
+    .intro { max-width: 670px; color: var(--muted); margin: 18px 0 28px; font-size: 1.05rem; }
+    .buttons { display: flex; gap: 13px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 11px 19px; border-radius: 9px; font-weight: 700; border: 1px solid var(--line); }
+    .btn.primary { background: linear-gradient(100deg, #397eea, #7959d8); border: 0; }
+    .btn.secondary { color: #dce7ff; background: rgba(255,255,255,.03); }
+    section { padding: 78px 0; scroll-margin-top: 75px; }
+    .section-tag { color: var(--blue); font-size: .76rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; }
+    .section-title { font-size: clamp(1.8rem, 4vw, 2.5rem); margin: 7px 0 13px; }
+    .section-lead { color: var(--muted); max-width: 720px; margin-bottom: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
+    .card {
+      background: linear-gradient(145deg, rgba(17,26,46,.96), rgba(13,21,39,.96));
+      border: 1px solid var(--line); border-radius: 16px; padding: 23px;
+    }
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; }
+    .card p, .card li { color: var(--muted); }
+    .card ul { padding-left: 20px; }
+    .chips { display: flex; gap: 10px; flex-wrap: wrap; }
+    .chip { background: rgba(112,167,255,.10); color: #c5dcff; border: 1px solid rgba(112,167,255,.22); padding: 7px 12px; border-radius: 30px; font-size: .9rem; }
+    .small-note { color: var(--muted); font-size: .88rem; margin-top: 14px; }
+    .contact-card { max-width: 700px; }
+    footer { border-top: 1px solid var(--line); padding: 25px 0; color: var(--muted); text-align: center; font-size: .88rem; }
+    @media (max-width: 700px) {
+      nav { align-items: flex-start; flex-direction: column; padding: 14px 0; }
+      .navlinks { gap: 12px 17px; }
+      .hero { min-height: 68vh; padding-top: 65px; }
+      .grid { grid-template-columns: 1fr; }
+      section { padding: 60px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a class="brand" href="#home">Hafsa<span>.</span></a>
+      <div class="navlinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Academic Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div>
+        <p class="eyebrow">Welcome to my portfolio</p>
+        <h1>Hi, I'm <span>Hafsa Ijaz</span></h1>
+        <h2>MSc Software Engineering Student</h2>
+        <p class="intro">
+          I am building my knowledge of software engineering through university
+          coursework and practical learning. I am interested in exploring
+          technology, strengthening my programming foundations, and continuing
+          to develop my technical skills.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="#about">Discover More</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <p class="section-tag">A little introduction</p>
+        <h2 class="section-title">About Me</h2>
+        <p class="section-lead">
+          I am an MSc Software Engineering student at The Islamia University of
+          Bahawalpur. My current focus is on learning core computing concepts,
+          practising programming fundamentals, and gaining confidence through
+          academic exercises. I am at the beginning of my professional journey
+          and motivated to keep learning.
+        </p>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <p class="section-tag">My academic background</p>
+        <h2 class="section-title">Education</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>MSc Software Engineering</h3>
+            <p>The Islamia University of Bahawalpur</p>
+            <p class="small-note">Currently studying · 5th semester</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <p class="section-tag">What I have studied</p>
+        <h2 class="section-title">Technical Learning</h2>
+        <p class="section-lead">
+          These are areas I have studied or practised as part of my learning.
+          I am continuing to improve my understanding and practical ability.
+        </p>
+        <div class="chips">
+          <span class="chip">C Programming — introductory</span>
+          <span class="chip">Linux — beginner</span>
+          <span class="chip">Ubuntu — beginner</span>
+          <span class="chip">Operating Systems — coursework</span>
+        </div>
+        <p class="small-note">Skill labels are intentionally beginner-level and can be updated as your experience grows.</p>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="container">
+        <p class="section-tag">University practice</p>
+        <h2 class="section-title">Academic Work & Practical Learning</h2>
+        <p class="section-lead">
+          This section highlights coursework and lab exercises, not commercial
+          or client projects.
+        </p>
+        <div class="grid">
+          <article class="card">
+            <h3>Operating Systems Lab</h3>
+            <p>Academic practice with page replacement concepts and simulations, including FIFO and LRU exercises.</p>
+          </article>
+          <article class="card">
+            <h3>Linux & Ubuntu Practice</h3>
+            <p>Beginner practical work using Ubuntu/Linux command-line tools as part of university lab activities.</p>
+          </article>
+          <article class="card">
+            <h3>C Programming Coursework</h3>
+            <p>Introductory study and practice of C programming concepts through academic exercises.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <p class="section-tag">Let's connect</p>
+        <h2 class="section-title">Contact</h2>
+        <div class="card contact-card">
+          <h3>I'd be happy to connect.</h3>
+          <p>
+            For academic or professional networking, you can add your preferred
+            email address and LinkedIn profile here.
+          </p>
+          <p class="small-note">Before publishing, replace this text with your real contact details. Do not publish private information you do not want to share.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Hafsa Ijaz · Personal Student Portfolio</div>
+  </footer>
+</body>
+</html>
